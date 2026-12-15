@@ -1,0 +1,28 @@
+import type { RouteDefinition } from "@/lib/app-routes";
+
+export const adminRoutes: RouteDefinition[] = [
+  { path: "/admin/dashboard", key: "adminDashboard", role: "admin", title: "Admin dashboard", titleAr: "لوحة الإدارة" },
+  { path: "/admin/customers", key: "adminCustomers", role: "admin", title: "Customers", titleAr: "العملاء" },
+  { path: "/admin/suppliers", key: "adminSuppliers", role: "admin", title: "Suppliers", titleAr: "الموردون" },
+  { path: "/admin/products", key: "adminProducts", role: "admin", title: "Products", titleAr: "المنتجات" },
+  { path: "/admin/categories", key: "adminCategories", role: "admin", title: "Categories", titleAr: "الفئات" },
+  { path: "/admin/brands", key: "adminBrands", role: "admin", title: "Brands", titleAr: "العلامات التجارية" },
+  { path: "/admin/orders", key: "adminOrders", role: "admin", title: "Orders", titleAr: "الطلبات" },
+  { path: "/admin/subscriptions", key: "adminSubscriptions", role: "admin", title: "Subscriptions", titleAr: "الاشتراكات" },
+  { path: "/admin/payments", key: "adminPayments", role: "admin", title: "Payments", titleAr: "المدفوعات" },
+  { path: "/admin/promotions", key: "adminPromotions", role: "admin", title: "Promotions", titleAr: "العروض الترويجية" },
+  { path: "/admin/verification", key: "adminVerification", role: "admin", title: "Verification", titleAr: "التحقق" },
+  { path: "/admin/reviews", key: "adminReviews", role: "admin", title: "Reviews", titleAr: "التقييمات" },
+  { path: "/admin/questions", key: "adminQuestions", role: "admin", title: "Questions", titleAr: "الأسئلة" },
+  { path: "/admin/reports", key: "adminReports", role: "admin", title: "Reports", titleAr: "التقارير" },
+  { path: "/admin/disputes", key: "adminDisputes", role: "admin", title: "Disputes", titleAr: "النزاعات" },
+  { path: "/admin/support", key: "adminSupport", role: "admin", title: "Support tickets", titleAr: "تذاكر الدعم" },
+  { path: "/admin/announcements", key: "announcements", role: "admin", title: "Announcements", titleAr: "الإعلانات" },
+  { path: "/admin/banners", key: "banners", role: "admin", title: "Homepage banners", titleAr: "لافتات الصفحة الرئيسية" },
+  { path: "/admin/analytics", key: "adminAnalytics", role: "admin", title: "Analytics", titleAr: "التحليلات" },
+  { path: "/admin/activity", key: "activity", role: "admin", title: "Activity", titleAr: "النشاط" },
+  { path: "/admin/audit-logs", key: "auditLogs", role: "admin", title: "Audit logs", titleAr: "سجلات التدقيق" },
+  { path: "/admin/administrators", key: "administrators", role: "admin", title: "Administrators", titleAr: "المسؤولون" },
+  { path: "/admin/settings", key: "adminSettings", role: "admin", title: "Settings", titleAr: "الإعدادات" },
+  { path: "/admin/maintenance", key: "maintenance", role: "admin", title: "Maintenance", titleAr: "الصيانة" },
+];
